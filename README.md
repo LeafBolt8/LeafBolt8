@@ -18,4 +18,6 @@
 ---
 [![](https://komarev.com/ghpvc/?username=LeafBolt8&icon=0&color=0)](https://visitcount.itsvg.in)
 
+[![My 2026 GitHub Wrapped](https://git-wrapped.com/api/github/wrapped-card?username=LeafBolt8&theme=0)](https://git-wrapped.com/profiles/LeafBolt8)
+
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
